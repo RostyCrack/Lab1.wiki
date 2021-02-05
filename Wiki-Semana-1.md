@@ -1,7 +1,7 @@
 Welcome to the MiaLacu-y-Rosty wiki!
 
 **1. Atributos y Métodos:** Tipos más específicos de una clase
-**1. Atributos:** Plantilla que define la esencia de un objeto, como su apariencia, sus características y su movimiento.
+**2. Atributos:** Plantilla que define la esencia de un objeto, como su apariencia, sus características y su movimiento.
 **3. Base Class, Object Template:** Clase más genérica y global de un grupo de clases.
 **4. Instancia:** Objeto de la clase.
 **5. Interpretador:** Convierte el código fuente en un código de máquina que la computadora puede entender. Esto garantiza que haya agregado el código fuente o la clase correctamente antes de continuar.
