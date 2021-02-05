@@ -1,4 +1,3 @@
-Welcome to the MiaLacu-y-Rosty wiki!
 
 **1. Atributos y Métodos:** Tipos más específicos de una clase.
 
